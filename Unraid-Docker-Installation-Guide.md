@@ -32,12 +32,12 @@ With that in mind, the installation of Libreddit is rather simple once you have 
 12.	Add in your static IP address that you will utilize for Libreddit. (_It makes it easier to get to your hosted instance_)
 
 13.	Now add in a ‘port’ as;
-•	Name – Port
-•	Container Port – 8080
-•	Host Port – 8080 (_this could be changed to whatever suits your local server port requirements if your 8080 is already in use_)
-•	Default Value – 8080 (_this could be changed to whatever suits your local server port requirements - as above_)
-•	Connection Type – TCP
-•	Description – Container Port: 8080
+* 	Name – Port
+* 	Container Port – 8080
+* 	Host Port – 8080 (_this could be changed to whatever suits your local server port requirements if your 8080 is already in use_)
+* 	Default Value – 8080 (_this could be changed to whatever suits your local server port requirements - as above_)
+* 	Connection Type – TCP
+* 	Description – Container Port: 8080
 
 14.	Click apply to download/install/start the container.
 
