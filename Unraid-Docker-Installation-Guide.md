@@ -21,7 +21,7 @@ With that in mind, the installation of Libreddit is rather simple once you have 
 
 7.	Set the toggle on the right in the template as ‘advanced view’ (_It defaults to basic view_)
 
-8.	Set your ‘Icon URL’ as  https://raw.githubusercontent.com/spikecodes/libreddit/master/static/logo.png (_This will provide you with the Libreddit logo_)
+8.	Set your ‘Icon URL’ as https://raw.githubusercontent.com/spikecodes/libreddit/master/static/logo.png (_This will provide you with the Libreddit logo_)
 
 9.	Set your ‘WebUI’ as http://[IP]:[PORT:8080]/ (_This could be changed to whatever suits your local server port requirements - see below_)
 
